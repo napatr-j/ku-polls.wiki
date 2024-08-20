@@ -1,1 +1,2 @@
-test
+### Vision Statement
+Our vision is to create a user-friendly and secure online platform, KU Polls, where members of Kasetsart University can easily create, participate in, and view the results of polls. This project aims to facilitate meaningful interactions and decision-making within the university community. Additionally, it serves as a learning experience for the development team, enhancing our skills in web development using Django. The ultimate goal is to deliver a functional, scalable, and maintainable application that benefits both the users and the developers.
