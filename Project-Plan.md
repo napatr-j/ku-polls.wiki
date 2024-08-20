@@ -22,10 +22,10 @@ Iteration 1: Set up the basic project structure.
 
 ### Technology and Tools
 ***
-Programming Language: Python
-Framework: Django
-Version Control: Git
-Workflow: GitHub Flow
-IDE: PyCharm
-Testing Framework: unittest (for unit testing)
+* Programming Language: Python
+* Framework: Django
+* Version Control: Git
+* Workflow: GitHub Flow
+* IDE: PyCharm
+* Testing Framework: unittest (for unit testing)
 
