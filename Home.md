@@ -5,4 +5,4 @@ This wiki serves as the central hub for all documentation related to the KU Poll
 * [Iteration 1 Plan](../../wiki/Iteration-1-Plan)
 * [Vision and Scope](../../wiki/Vision-and-Scope)
 * [Requirements](../../wiki/Requirements)
-* [Project Plan](../../wiki/Project-Plan)
+* [Project Plan](./Project-Plan)
