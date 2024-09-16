@@ -12,13 +12,21 @@ All work products will be managed using Git and the GitHub Flow workflow.
 
 ### Schedule
 ***
-| Iteration  | Duration | Work | Milestone |
-| ------------- | ------------- | ------------- | ------------- |
-| Iteration 1 | Week 1  | Project setup and initial configuration | Basic system functional. |
+| Iteration | Work | 
+| ------------- | ------------- | 
+| Iteration 1 |  Project setup and initial configuration | 
+| Iteration 2 |  Add end_vote to the Question model and improve the navigation and page layout |  
+| Iteration 3 |  Add login/logout feature to the website and other relatable features |
+| Iteration 4 | Add GitHub Action to the repository and deploy it | 
 
 ### A goal for each iteration
 ***
-Iteration 1: Set up the basic project structure.
+| Iteration | Goal | 
+| ------------- | ------------- | 
+| Iteration 1 |  Application officially set up. | 
+| Iteration 2 |  Application has an end date for polls, and improves everything. |  
+| Iteration 3 |  Application has a "Vote" model and the vote function cares about login/logout of users. Users can login/logout to the application. |
+| Iteration 4 | Finish everything and deploy it | 
 
 ### Technology and Tools
 ***
